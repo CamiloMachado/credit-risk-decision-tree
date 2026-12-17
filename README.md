@@ -9,6 +9,7 @@ Em operações de crédito, avaliar corretamente o risco de inadimplência ajuda
 * Notebook principal de análise e modelagem em Python (`.ipynb`)
 * Módulo auxiliar `aed.py` (para cálculo de *Information Value* e análise bivariada)
 * Base de dados `dados_bom_pagador.csv`
+* lista de bibliotecas do Python `requirements.txt`
 
 ## Estrutura da Análise
 1. **Exploração Inicial e Distribuição:** Inspeção de tipos de dados, estatísticas descritivas (`df.info()`, `df.describe()`), distribuição da variável `Bom_Pagador` e gráficos exploratórios (`pairplot`, distribuição).
