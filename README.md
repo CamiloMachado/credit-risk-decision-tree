@@ -5,6 +5,11 @@ Projeto de análise exploratória de dados e classificação preditiva em Python
 ## Contexto e Objetivo
 Em operações de crédito, avaliar corretamente o risco de inadimplência ajuda a equilibrar aprovação de clientes e mitigação de perdas. Este projeto explora o comportamento das variáveis em relação à variável alvo (`Bom_Pagador`) e treina um modelo interpretável de **Árvore de Decisão** para classificação binária.
 
+## Estrutura do Repositório
+* Notebook principal de análise e modelagem em Python (`.ipynb`)
+* Módulo auxiliar `aed.py` (para cálculo de *Information Value* e análise bivariada)
+* Base de dados `dados_bom_pagador.csv`
+
 ## Estrutura da Análise
 1. **Exploração Inicial e Distribuição:** Inspeção de tipos de dados, estatísticas descritivas (`df.info()`, `df.describe()`), distribuição da variável `Bom_Pagador` e gráficos exploratórios (`pairplot`, distribuição).
 2. **Análise de Information Value (IV) e Bivariada:** Avaliação do poder preditivo das variáveis e análise bivariada (incluindo *odds* para variáveis como `Idade`) utilizando o módulo `aed`.
@@ -27,4 +32,4 @@ Em operações de crédito, avaliar corretamente o risco de inadimplência ajuda
 ## Limitações e Próximos Passos
 * O conjunto de teste possui tamanho reduzido (`20` registros), o que torna as métricas sensíveis a poucas observações.
 * Testar diferentes profundidades (`max_depth` em `3`, `4` e `5`) e avaliar a matriz de confusão considerando o impacto de aprovar um mau pagador (*falso positivo* na classe `1`) versus recusar um bom pagador.
-* Documentar as dependências (incluindo a disponibilidade do módulo `aed`) para facilitar a reprodução do notebook.
+* Incluir um `requirements.txt` para facilitar a instalação das bibliotecas em novos ambientes.
